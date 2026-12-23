@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: 'XOOPS Oledrion (MyShop) Tutorial'
+  structure:
+    - type: space
+      key: space-oledrion-tutorial
+      title: 'XOOPS Oledrion (MyShop) Tutorial'
+      path: oledrion-tutorial
+      default: true
+      content:
+        directory: ./
